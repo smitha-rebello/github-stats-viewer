@@ -55,3 +55,7 @@ document.getElementById("search").addEventListener("click", () => {
         return;
     fetchUser(input.value);
 });
+document.getElementById("username").addEventListener("keydown", (e) => {
+    if (e.key === "Enter")
+        document.getElementById("search").click();
+});
